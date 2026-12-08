@@ -105,7 +105,8 @@ cover: {
   spread3: {
     journalBg: "./_assets/media/4f5f5e4697e65127fbeda0ff675573d4.png",
     closingLetter:
-      "And just like that, another little chapter becomes a memory. I hope you always remember how loved you are, not just today, but in all the ordinary moments in between. Here’s to late-night conversations, silly pictures, unexpected adventures, and all the memories we haven’t made yet. Whatever comes next, I’m really glad I get to be a part of it.",
+      "Today is all about celebrating my sweetest, brightest soul. Even though it’s only been a few months—from our first kiss and the first time I held you in my arms, to your stories, random plans like getting caught on our night out,  even the quiet moments, and every day that somehow became unforgettable. I hope today reminds you just how loved you are and how much brighter you make everyone’s life. You’re truly the best person anyone could ask for. ♡",
+
     polaroid: {
       src: "./_assets/media/photos/IMG_6702.png",
       caption: "Here's to what comes next",
