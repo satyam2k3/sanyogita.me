@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+html,
+body {
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+  overscroll-behavior-y: none;
+}
+
+@font-face {
+  font-family: "Amsterdam One";
+  src: url("./_assets/fonts/f54350c5806df07d11b34c4d581f61c5.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Schoolbell";
+  src: url("./_assets/fonts/7deec4420490584fe4a81d4d54e8f21e.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Radley";
+  src: url("./_assets/fonts/e9732f4eaff2a8376a731132ba8ee8c2.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Para";
+  src: url("./_assets/fonts/754be84373f281b087c2e6c4f33d0f75.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px) rotate(var(--rot, 0deg)); }
+  50% { transform: translateY(-6px) rotate(var(--rot, 0deg)); }
+}
+
+.animate-float {
+  animation: floatSlow 4.5s ease-in-out infinite;
+}
+
+/* Sunflower Stroke & Petal Reveal Animations */
+.petalfill {
+  opacity: 0;
+  transition: opacity 0.65s ease;
+}
+
+.petalfill.show {
+  opacity: 1;
+}
+
+.drawline {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: var(--length, 500);
+  stroke-dashoffset: var(--length, 500);
+}
+
+.drawline.draw {
+  animation: drawLine 0.75s cubic-bezier(0.3, 0.7, 0.25, 1) forwards;
+}
+
+@keyframes drawLine {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes gentleSway {
+  0%, 100% {
+    transform: rotate(-1deg) translateY(0px);
+  }
+  50% {
+    transform: rotate(1.2deg) translateY(-5px);
+  }
+}
+
+.animate-bouquet-sway {
+  transform-origin: 50% 88%;
+  animation: gentleSway 5.5s ease-in-out infinite;
+}
+
+@keyframes floatMote {
+  0% {
+    transform: translateY(0px) scale(0.75);
+    opacity: 0;
+  }
+  30% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translateY(-95px) scale(1.15);
+    opacity: 0;
+  }
+}
+
+.animate-mote {
+  animation: floatMote var(--dur, 4.5s) ease-in-out var(--delay, 0s) infinite;
+}
