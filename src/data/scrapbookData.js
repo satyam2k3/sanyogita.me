@@ -82,22 +82,22 @@ cover: {
       "I could keep a little box of everything from this year; it would probably be filled with blurry pictures, ridiculous conversations, tiny surprises, and all the moments that meant more than they seemed to at the time. For now, I just want you to enjoy being celebrated today because you absolutely deserve it. ❤️",
     framedMockups: [
       {
-        src: "./_assets/media/8b334912484c3069612bdedcf5701748.png",
+        src: "./_assets/media/photos/IMG_6948.jpg",
         caption: "Chapter snapshot I",
         rotation: "-2deg",
       },
       {
-        src: "./_assets/media/854a78055e80c9018972ac28f4bd98bf.png",
-        caption: "Chapter snapshot II",
+        src: "./_assets/media/photos/IMG_6711.png",
+        caption: "Diwali Made For Two",
         rotation: "2deg",
       },
     ],
     filmstripPhotos: [
       { src: "./_assets/media/photos/IMG_6420.png", caption: "Frame 01" },
-      { src: "./_assets/media/photos/f544aaa8-247e-4647-bee3-4b118e82c978.JPG", caption: "Frame 02" },
-      { src: "./_assets/media/ed8e05d1322112e88db53cec1db28a9c.png", caption: "Frame 03" },
-      { src: "./_assets/media/fb1173fc3dddc734b9a155f056ddeaa5.png", caption: "Frame 04" },
-      { src: "./_assets/media/e178271b7ef54b2179acea148ab41c83.png", caption: "Frame 05" },
+      { src: "./_assets/media/photos/IMG_6829.png", caption: "Frame 02" },
+      { src: "./_assets/media/photos/IMG_6934.png", caption: "Frame 03" },
+      { src: "./_assets/media/photos/IMG_6984.png", caption: "Frame 04" },
+      { src: "./_assets/media/photos/IMG_6715.png", caption: "Frame 05" },
     ],
   },
 
@@ -106,12 +106,12 @@ cover: {
     closingLetter:
       "And just like that, another little chapter becomes a memory. I hope you always remember how loved you are, not just today, but in all the ordinary moments in between. Here’s to late-night conversations, silly pictures, unexpected adventures, and all the memories we haven’t made yet. Whatever comes next, I’m really glad I get to be a part of it.",
     polaroid: {
-      src: "./_assets/media/f15ea86c1ae2843a8d47980fe41abcde.png",
+      src: "./_assets/media/photos/IMG_6702.png",
       caption: "Here's to what comes next",
       rotation: "8deg",
     },
     songCard: {
-      stickerSrc: "/sanyogita/_assets/media/c27b2757c404218d1bdb9d01ae058d0e.png",
+      stickerSrc: "./_assets/media/c27b2757c404218d1bdb9d01ae058d0e.png",
       ctaText: "Play our song",
       songLabel: "Our Song",
       youtubeUrl: "https://youtu.be/GDND88fqt1o?si=zqgI6JxUmfTJuxga",

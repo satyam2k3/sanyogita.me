@@ -517,7 +517,7 @@ export default function App() {
             {/* SPREAD 3: CHAPTER CLOSING LETTER & INTERACTIVE SONG CARD */}
             <section className="relative rounded-2xl sm:rounded-3xl bg-white/85 backdrop-blur-sm p-5 sm:p-10 shadow-xl border border-white">
               <div className="grid grid-cols-1 md:grid-cols-12 gap-6 sm:gap-8 items-center">
-                <div className="md:col-span-5 flex flex-col items-center space-y-5 sm:space-y-6">
+                <div className="md:col-span-5 flex flex-col items-center space-y-2 sm:space-y-3">
                   <PolaroidCard
                     src={SCRAPBOOK_DATA.spread3.polaroid.src}
                     caption={SCRAPBOOK_DATA.spread3.polaroid.caption}
@@ -525,40 +525,7 @@ export default function App() {
                     onZoom={setLightboxItem}
                     className="w-56 sm:w-64"
                   />
-
-                  {/* <div className="w-full max-w-xs">
-                    {!showSongPlayer ? (
-                      <button
-                        type="button"
-                        onClick={() => setShowSongPlayer(true)}
-                        className="relative w-full group cursor-pointer transition-transform hover:scale-105 active:scale-95"
-                      >
-                        <img
-                          src={assetUrl(SCRAPBOOK_DATA.spread3.songCard.stickerSrc)}
-                          alt="Play Song"
-                          className="w-full rounded-xl shadow-md"
-                        />
-                        <span
-                          style={{ fontFamily: bodyFont }}
-                          className="absolute inset-0 flex items-center justify-center text-2xl sm:text-3xl text-[#faf4e9] drop-shadow-[0_2px_4px_rgba(0,0,0,0.75)]"
-                        >
-                          ▶ {SCRAPBOOK_DATA.spread3.songCard.ctaText}
-                        </span>
-                      </button>
-                    ) : (
-                      <div className="rounded-2xl overflow-hidden shadow-lg border border-sky-200 bg-black">
-                        <div className="aspect-video">
-                          <iframe
-                            className="w-full h-full"
-                            src={`https://www.youtube-nocookie.com/embed/${SCRAPBOOK_DATA.spread3.songCard.youtubeId}?autoplay=1`}
-                            title={SCRAPBOOK_DATA.spread3.songCard.songLabel}
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                            allowFullScreen
-                          />
-                        </div>
-                      </div>
-                    )}
-                  </div> */}
+                  
                   <div className="relative w-full max-w-xs flex flex-col items-center">
                     <button
                       type="button"
@@ -573,7 +540,7 @@ export default function App() {
                         }`}
                       />
 
-                      {/* Floating musical notes beside the radio while playing */}
+                      {/* Floating musical notes beside the cassette while playing */}
                       {showSongPlayer && (
                         <div
                           aria-hidden="true"
@@ -584,9 +551,10 @@ export default function App() {
                         </div>
                       )}
 
+                      {/* Positioned on the bottom black section of the cassette */}
                       <span
                         style={{ fontFamily: bodyFont }}
-                        className="absolute inset-0 flex items-center justify-center text-2xl sm:text-3xl text-[#faf4e9] drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)]"
+                        className="absolute inset-x-0 bottom-[14.5%] flex items-center justify-center text-lg sm:text-2xl leading-none text-[#faf4e9] tracking-wide drop-shadow-[0_1px_3px_rgba(0,0,0,0.95)]"
                       >
                         {showSongPlayer
                           ? "❚❚ Playing... (Tap to stop)"
@@ -594,7 +562,7 @@ export default function App() {
                       </span>
                     </button>
 
-                    {/* Hidden 1x1 YouTube Audio Player beside the radio */}
+                    {/* Hidden 1x1 YouTube Audio Player beside the cassette */}
                     {showSongPlayer && ytVideoId && (
                       <iframe
                         className="w-px h-px opacity-0 pointer-events-none absolute bottom-0 right-0"
