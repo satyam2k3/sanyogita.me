@@ -10,8 +10,9 @@ export const CURSIVE_FONTS = [
 export const SCRAPBOOK_DATA = {
   // Toggle true while picking your favorite cursive font, set false before sharing
   showFontCustomizer: false,
-  defaultTitleFont: "'Amsterdam One', cursive",
-  defaultBodyFont: "'Caveat', cursive",
+  defaultTitleFont: "'Amsterdam One','ScrapbookTitle', 'Great Vibes', 'Apple Chancery', 'Dancing Script', cursive",
+  bodyFont: "'ScrapbookBody', 'Dancing Script', 'Apple Chancery', cursive",
+  defaultBodyFont: "'Caveat','Dancing Script', 'Apple Chancery', cursive",
 
   assets: {
     pageBg: "./_assets/media/background.jpg",
@@ -82,8 +83,8 @@ cover: {
       "I could keep a little box of everything from this year; it would probably be filled with blurry pictures, ridiculous conversations, tiny surprises, and all the moments that meant more than they seemed to at the time. For now, I just want you to enjoy being celebrated today because you absolutely deserve it. ❤️",
     framedMockups: [
       {
-        src: "./_assets/media/photos/IMG_6948.jpg",
-        caption: "Chapter snapshot I",
+        src: "./_assets/media/photos/IMG_6948.png",
+        caption: "Cute, Chaotic, Completly Mine", // can go with "our silly train date", "Cute, chaotic, completly mine", "Adoring Your Playful Side"
         rotation: "-2deg",
       },
       {
