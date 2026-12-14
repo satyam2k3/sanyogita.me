@@ -44,11 +44,17 @@ function PolaroidCard({ src, caption, rotation = "0deg", onZoom, className = "" 
 }
 
 export default function App() {
-  // Stages: "closed" -> "opening" -> "sunflowers" -> "scrapbook"
-  const [stage, setStage] = useState("closed");
+  // Stages: "intro" -> "closed" -> "opening" -> "sunflowers" -> "scrapbook"
+  const [stage, setStage] = useState("intro");
+  const [saidNo, setSaidNo] = useState(false);
   const [showSongPlayer, setShowSongPlayer] = useState(false);
   const [lightboxItem, setLightboxItem] = useState(null);
   const [openExtraIndex, setOpenExtraIndex] = useState(null);
+  const gateColor = "#2b4c7e";
+  // const gateDisplayFont = "'Moo Lah Lah', 'Henny Penny', cursive";
+  const gateDisplayFont = "'Henny Penny', cursive";
+  const gateUiFont = "'Fira Sans', 'Inter', sans-serif";
+
   const spread2NoteSize = "text-[24px] sm:text-[30px] leading-relaxed";
   const titleFont = SCRAPBOOK_DATA.defaultTitleFont;
   const bodyFont = SCRAPBOOK_DATA.defaultBodyFont;
@@ -67,6 +73,7 @@ export default function App() {
       setStage("sunflowers");
     }, 850);
   };
+
   const ytVideoId = extractYoutubeId(
     SCRAPBOOK_DATA.spread3.songCard.youtubeUrl ||
       SCRAPBOOK_DATA.spread3.songCard.youtubeId
@@ -83,6 +90,112 @@ export default function App() {
           stage === "scrapbook" ? "bg-[#dcecfc]/70 backdrop-blur-[1px]" : ""
         }`}
       >
+      {/* STAGE 0: INTRO "DO YOU WANT TO SEE?" GATE */}
+        {stage === "intro" && (
+          <main className="min-h-[100dvh] w-full flex flex-col items-center justify-center px-5 py-10 text-center select-none">
+            {!saidNo ? (
+              <div
+                key="ask"
+                className="relative max-w-3xl w-full flex flex-col items-center"
+              >
+                <div className="relative flex items-center justify-center animate-[fadeInUp_0.45s_ease-out_both]">
+                  <h1
+                    style={{
+                      fontFamily: bodyFont,
+                      color: gateColor,
+                    }}
+                    className="text-[76px] sm:text-[120px] leading-none font-normal tracking-wide drop-shadow-[0_4px_0_rgba(255,255,255,0.95)]"
+                  >
+                    Hey!!
+                  </h1>
+                  <img
+                    src={assetUrl("/_assets/media/cat-ask.png")}
+                    alt="Cute kitten"
+                    // className="w-32 sm:w-45 -ml-2 -mt-6 sm:-mt-10 rotate-3 object-contain drop-shadow-md pointer-events-none"
+                    className="w-28 sm:w-40 ml-2 sm:ml-4 -mt-5 sm:-mt-9  object-contain drop-shadow-md pointer-events-none"
+                  />
+                </div>
+
+                <p
+                  style={{
+                    fontFamily: gateUiFont,
+                    animationDelay: "80ms",
+                  }}
+                  className="mt-8 sm:mt-12 text-4xl sm:text-6xl leading-tight font-bold text-[#1e3557] tracking-normal drop-shadow-[0_1px_0_rgba(255,255,255,0.85)] animate-[fadeInUp_0.45s_ease-out_both]"
+                >
+                  I made something for you
+                </p>
+
+                <p
+                  style={{
+                    fontFamily: bodyFont,
+                    animationDelay: "160ms",
+                  }}
+                  className="mt-2 sm:mt-3 text-4xl sm:text-6xl text-[#2b4c7e] leading-tight drop-shadow-[0_1px_0_rgba(255,255,255,0.85)] animate-[fadeInUp_0.45s_ease-out_both]"
+                >
+                  Do you want to see?
+                </p>
+
+                <div
+                  style={{ animationDelay: "240ms" }}
+                  className="mt-9 sm:mt-11 flex items-center justify-center gap-6 sm:gap-9 animate-[fadeInUp_0.45s_ease-out_both]"
+                >
+                  <button
+                    type="button"
+                    onClick={() => setStage("closed")}
+                    style={{ fontFamily: gateUiFont }}
+                    className="px-12 sm:px-16 py-4 sm:py-5 rounded-full bg-gradient-to-b from-[#3b67a6] to-[#234270] border-2 border-white/90 text-white text-2xl sm:text-4xl font-bold tracking-wide shadow-[0_8px_20px_rgba(35,66,112,0.28)] hover:-translate-y-0.5 hover:scale-105 hover:shadow-[0_12px_24px_rgba(35,66,112,0.36)] active:scale-95 transition-all duration-200 cursor-pointer"
+                  >
+                    Yes
+                  </button>
+
+                  <button
+                    type="button"
+                    onClick={() => setSaidNo(true)}
+                    style={{ fontFamily: gateUiFont }}
+                    className="px-12 sm:px-16 py-4 sm:py-5 rounded-full bg-gradient-to-b from-[#6987b3] to-[#4a6794] border-2 border-white/90 text-white text-2xl sm:text-4xl font-bold tracking-wide shadow-[0_8px_20px_rgba(74,103,148,0.25)] hover:-translate-y-0.5 hover:scale-105 hover:shadow-[0_12px_24px_rgba(74,103,148,0.34)] active:scale-95 transition-all duration-200 cursor-pointer"
+                  >
+                    No
+                  </button>
+                </div>
+              </div>
+            ) : (
+              <div
+                key="angry"
+                className="max-w-2xl w-full flex flex-col items-center"
+              >
+                <img
+                  src={assetUrl("/_assets/media/cat-angry.png")}
+                  alt="Angry cat with flower"
+                  className="w-40 sm:w-56 mb-4 object-contain drop-shadow-md pointer-events-none animate-[fadeInUp_0.4s_ease-out_both]"
+                />
+
+                <h1
+                  style={{
+                    fontFamily: gateDisplayFont,
+                    color: gateColor,
+                    animationDelay: "80ms",
+                  }}
+                  className="text-5xl sm:text-8xl leading-tight font-normal tracking-wide uppercase drop-shadow-[0_4px_0_rgba(255,255,255,0.95)] animate-[fadeInUp_0.4s_ease-out_both]"
+                >
+                  HOW DARE YOU?
+                </h1>
+
+                <button
+                  type="button"
+                  onClick={() => setSaidNo(false)}
+                  style={{
+                    fontFamily: gateUiFont,
+                    animationDelay: "160ms",
+                  }}
+                  className="mt-8 sm:mt-10 px-12 sm:px-16 py-4 sm:py-5 rounded-full bg-gradient-to-b from-[#3b67a6] to-[#234270] border-2 border-white/90 text-white text-2xl sm:text-3xl font-bold tracking-wide shadow-[0_8px_20px_rgba(35,66,112,0.28)] hover:-translate-y-0.5 hover:scale-105 hover:shadow-[0_12px_24px_rgba(35,66,112,0.36)] active:scale-95 transition-all duration-200 cursor-pointer animate-[fadeInUp_0.4s_ease-out_both]"
+                >
+                  Go back!
+                </button>
+              </div>
+            )}
+          </main>
+        )}
         {/* STAGE 1: ENVELOPE COVER SCENE */}
         {(stage === "closed" || stage === "opening") && (
           <main
@@ -583,7 +696,7 @@ export default function App() {
                     />
                     <p
                       style={{ fontFamily: bodyFont, color: "#7e2929" }}
-                      className="text-[22px] sm:text-3xl leading-relaxed text-center"
+                      className="text-[22px] sm:text-3xl leading-relaxed text-center whitespace-pre-line"
                     >
                       {SCRAPBOOK_DATA.spread3.closingLetter}
                     </p>
@@ -645,8 +758,6 @@ export default function App() {
             )}
           </main>
         )}
-
-        
       </div>
 
       {/* PHOTO LIGHTBOX MODAL */}
