@@ -49,7 +49,7 @@ export default function App() {
   const [showSongPlayer, setShowSongPlayer] = useState(false);
   const [lightboxItem, setLightboxItem] = useState(null);
   const [openExtraIndex, setOpenExtraIndex] = useState(null);
-
+  const spread2NoteSize = "text-[24px] sm:text-[30px] leading-relaxed";
   const titleFont = SCRAPBOOK_DATA.defaultTitleFont;
   const bodyFont = SCRAPBOOK_DATA.defaultBodyFont;
   const inkColor = "#2d3a4b";
@@ -460,7 +460,7 @@ export default function App() {
                   <div className="rounded-2xl bg-[#fffdf9] p-5 sm:p-8 shadow-sm border border-stone-200/80">
                     <p
                       style={{ fontFamily: bodyFont, color: inkColor }}
-                      className="text-[21px] sm:text-[26px] leading-relaxed"
+                      className={`whitespace-pre-line ${spread2NoteSize}`}
                     >
                       {SCRAPBOOK_DATA.spread2.topNote}
                     </p>
@@ -481,7 +481,7 @@ export default function App() {
                   <div className="rounded-2xl bg-[#fffdf9] p-5 sm:p-8 shadow-sm border border-stone-200/80">
                     <p
                       style={{ fontFamily: bodyFont, color: inkColor }}
-                      className="text-[21px] sm:text-[26px] leading-relaxed"
+                      className={`whitespace-pre-line ${spread2NoteSize}`}
                     >
                       {SCRAPBOOK_DATA.spread2.bottomNote}
                     </p>
@@ -525,7 +525,7 @@ export default function App() {
                     onZoom={setLightboxItem}
                     className="w-56 sm:w-64"
                   />
-                  
+
                   <div className="relative w-full max-w-xs flex flex-col items-center">
                     <button
                       type="button"

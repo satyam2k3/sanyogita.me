@@ -78,9 +78,9 @@ cover: {
 
   spread2: {
     topNote:
-      "It’s kind of funny how a whole year can pass without you even realizing it. There have been so many versions of us packed into these past few months—random plans, stupid jokes, quiet moments, and days that somehow became unforgettable. I hope today reminds you just how loved you are and how much brighter you make the lives of the people around you.",
+      "Wishing you a day filled with love, laughter, and fun. May all of your dreams come true love you a lot!!  ❤️",
     bottomNote:
-      "I could keep a little box of everything from this year; it would probably be filled with blurry pictures, ridiculous conversations, tiny surprises, and all the moments that meant more than they seemed to at the time. For now, I just want you to enjoy being celebrated today because you absolutely deserve it. ❤️",
+      "Every day with you feels like a small celebration. Thank you for filling my life with warmth, laughter, and a love that feels safe and magical at the same time. I admire your heart, your strength, and the way you make even ordinary moments beautiful. ♡",
     framedMockups: [
       {
         src: "./_assets/media/photos/IMG_6948.png",
@@ -105,7 +105,7 @@ cover: {
   spread3: {
     journalBg: "./_assets/media/4f5f5e4697e65127fbeda0ff675573d4.png",
     closingLetter:
-      "Today is all about celebrating my sweetest, brightest soul. Even though it’s only been a few months—from our first kiss and the first time I held you in my arms, to your stories, random plans like getting caught on our night out,  even the quiet moments, and every day that somehow became unforgettable. I hope today reminds you just how loved you are and how much brighter you make everyone’s life. You’re truly the best person anyone could ask for. ♡",
+      "Celebrating my sweetest, brightest soul today. From our first kiss and holding you in my arms to getting caught on our night out, these past few months have been unforgettable. I hope today reminds you just how loved you are and how much brighter you make everyone’s life. You’re truly the best person anyone could ask for. ♡",
 
     polaroid: {
       src: "./_assets/media/photos/IMG_6702.png",
